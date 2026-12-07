@@ -9,6 +9,17 @@
     - fallback-mnt-nix@repology
   licenses:
     - Apache-2.0
+- repo: nix_stable_25_05
+  srcname: hcl2json
+  visiblename: hcl2json
+  version: 0.6.7
+  origversion: null
+  status: outdated
+  summary: Convert hcl2 to json
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - Apache-2.0
 - repo: aur
   srcname: hcl2json
   binname: hcl2json
@@ -60,17 +71,6 @@
     - fallback-mnt-nix@repology
   licenses:
     - Apache-2.0
-- repo: nix_stable_25_05
-  srcname: hcl2json
-  visiblename: hcl2json
-  version: 0.6.7
-  origversion: null
-  status: outdated
-  summary: Convert hcl2 to json
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - Apache-2.0
 - repo: nix_stable_25_11
   srcname: hcl2json
   visiblename: hcl2json
@@ -83,6 +83,17 @@
   licenses:
     - Apache-2.0
 - repo: nix_stable_26_05
+  srcname: hcl2json
+  visiblename: hcl2json
+  version: 0.6.9
+  origversion: null
+  status: newest
+  summary: Convert hcl2 to json
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_26_11
   srcname: hcl2json
   visiblename: hcl2json
   version: 0.6.9
