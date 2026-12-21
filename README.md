@@ -49,18 +49,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 26 · **Merged PRs**: 93 · **Open PRs**: 1 · **Closed issues**: 35 · **Open issues**: 9 · **Commits**: 256
+- **Releases**: 26 · **Merged PRs**: 93 · **Open PRs**: 3 · **Closed issues**: 35 · **Open issues**: 9 · **Commits**: 256
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-21 | 0 | 1 | 0 | 0 | 0 | 1 |
-| 90d | 2026-09-21 | 0 | 1 | 0 | 0 | 0 | 2 |
-| last180d | 2026-06-23 | 0 | 4 | 0 | 0 | 0 | 4 |
-| 360d | 2025-12-25 | 1 | 9 | 1 | 4 | 0 | 10 |
-| last720d | 2024-12-30 | 4 | 26 | 1 | 7 | 2 | 59 |
+| 30d | 2026-11-21 | 0 | 0 | 2 | 0 | 0 | 0 |
+| last60d | 2026-10-22 | 0 | 1 | 2 | 0 | 0 | 1 |
+| 90d | 2026-09-22 | 0 | 1 | 2 | 0 | 0 | 1 |
+| last180d | 2026-06-24 | 0 | 4 | 2 | 0 | 0 | 4 |
+| 360d | 2025-12-26 | 1 | 9 | 3 | 4 | 0 | 10 |
+| last720d | 2024-12-31 | 4 | 26 | 3 | 7 | 2 | 59 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for hcl2json lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T06:07:44Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:50:23Z._
